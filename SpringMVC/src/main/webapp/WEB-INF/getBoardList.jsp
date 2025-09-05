@@ -16,7 +16,7 @@
 <body>
 <center>
 <h1>게시글 목록</h1>
-<h3>${userName }님 환영합니다.</h3>
+<h3>${user.name }님 환영합니다.</h3>
 <a href="logout.do">LOG-OUT</a>
 <hr>
 
@@ -57,7 +57,7 @@
 </c:forEach>
 </table>
 
-<a href="insertBoard.html">글 등록 화면으로 이동</a>
+<a href="insertBoardView.do">글 등록 화면으로 이동</a>
 </center>
 </body>
 </html>

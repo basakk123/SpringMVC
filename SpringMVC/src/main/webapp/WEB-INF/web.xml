@@ -7,7 +7,7 @@
 	<display-name>SpringMVC</display-name>
 	
 	<welcome-file-list>
-		<welcome-file>login.html</welcome-file>
+		<welcome-file>index.html</welcome-file>
 	</welcome-file-list>
 
 	<!-- 글로벌 파라미터 설정 -->
